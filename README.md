@@ -139,6 +139,9 @@ console.assert(text === '期望的文字', '断言失败');
 你的支持是我持续分享的动力！
 
 > 可以通过微信/支付宝扫码，或在 GitHub 上给项目点个 ⭐ Star，都是对我很大的鼓励！
+<img width="497" height="701" alt="image" src="https://github.com/user-attachments/assets/a1e1f198-cc84-460d-8337-f6011e744a00" />
+<img width="455" height="557" alt="image" src="https://github.com/user-attachments/assets/6049bae4-b193-476c-bd31-6591d110c589" />
+
 
 ---
 
