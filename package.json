@@ -1,0 +1,22 @@
+{
+    "name": "wechat-miniprogram-autotest",
+    "version": "1.0.0",
+    "description": "微信小程序自动化测试连接模板 | WeChat Mini Program automation test starter",
+    "main": "test-connection.js",
+    "scripts": {
+        "test": "node test-connection.js",
+        "test:custom": "node test-connection.js --devtools \"C:\\Program Files (x86)\\微信web开发者工具\" --project \"C:\\your-project\""
+    },
+    "keywords": [
+        "wechat",
+        "miniprogram",
+        "automation",
+        "test",
+        "miniprogram-automator"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "miniprogram-automator": "^0.12.1"
+    }
+}
