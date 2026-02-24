@@ -2,6 +2,8 @@
 
 > 解决 Windows 下 `miniprogram-automator` 连接微信开发者工具的全套踩坑方案
 
+**作者：量子泡菜** | [GitHub](https://github.com/lantianhao070)
+
 ## 特性
 
 - ✅ **自动探测**默认安装路径，大多数情况零配置
@@ -131,6 +133,19 @@ console.assert(text === '期望的文字', '断言失败');
 
 ---
 
+## ☕ 请我喝杯咖啡
+
+如果这个项目帮到了你，欢迎请我喝杯咖啡 😄  
+你的支持是我持续分享的动力！
+
+> 可以通过微信/支付宝扫码，或在 GitHub 上给项目点个 ⭐ Star，都是对我很大的鼓励！
+
+---
+
 ## License
 
 MIT
+
+---
+
+*Made with ❤️ by [量子泡菜](https://github.com/lantianhao070)*
